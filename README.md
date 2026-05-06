@@ -1,0 +1,2 @@
+# memecmo
+AI GEO
